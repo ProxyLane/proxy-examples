@@ -32,6 +32,7 @@ Use your ProxyLane connection details with these examples. Keep the same scripts
 | --- | --- | --- |
 | Collect a JSON document through a proxy | [Python + curl](#python--curl) | Accepted records in JSON and CSV |
 | Use a proxy in a browser | [Playwright](#playwright) | Validated records in JSON |
+| Connect ProxyLane MCP & Playwright MCP | [MCP templates](#mcp--ai-coding-agents) | OAuth 2.1 setup and credential-free JSON templates |
 | Check your SEO collector output | [SEO observations](#seo-observations) | Accepted observations and cost summary |
 | Compare providers on the same job | [Migration worksheet](#migration-worksheet) | A CSV for your own measurements |
 
@@ -95,6 +96,12 @@ Inspect `browser-result.json`: expected **2 accepted, 2 rejected**. For an insta
 This example reads one JSON document through a browser. It does not scrape arbitrary websites; it blocks redirects and subresources. HTTP(S) proxy authentication is supported; authenticated SOCKS is not.
 
 [Read the Playwright guide](https://proxylane.dev/blog/playwright-proxy) · [View browser source](browser.mjs)
+
+## MCP & AI coding agents
+
+Connect `https://proxylane.dev/mcp` over Streamable HTTP + OAuth 2.1 in Claude Code or Codex, or start from [`mcp/playwright-mcp.json`](mcp/playwright-mcp.json) using `<PROXY_HOST>:<PROXY_PORT>` and private environment variables.
+
+[Open MCP setup & templates](mcp/README.md) · [Turnkey MCP integrations](https://proxylane.dev/integrations) · [Proxy config generator](https://proxylane.dev/tools/proxy-config-generator) · [Playwright MCP proxy guide](https://proxylane.dev/blog/playwright-mcp-proxy)
 
 ## SEO observations
 
