@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.proxylane/proxylane",
+  "title": "ProxyLane MCP",
+  "description": "Provision residential, mobile, and static ISP proxies, verify IP reputation, and export lists.",
+  "version": "1.1.0",
+  "websiteUrl": "https://proxylane.dev/mcp-access",
+  "icons": [
+    {
+      "src": "https://proxylane.dev/assets/proxylane-mark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "144x144"
+      ]
+    },
+    {
+      "src": "https://proxylane.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://proxylane.dev/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "documentationUrl": "https://docs.proxylane.dev",
+      "integrationsUrl": "https://proxylane.dev/integrations",
+      "llmsTxtUrl": "https://proxylane.dev/llms.txt",
+      "skillsRepository": "https://github.com/ProxyLane/skills",
+      "examplesRepository": "https://github.com/ProxyLane/proxy-examples"
+    }
+  }
+}
