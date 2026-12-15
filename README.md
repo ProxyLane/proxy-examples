@@ -33,6 +33,7 @@ Use your ProxyLane connection details with these examples. Keep the same scripts
 | Collect a JSON document through a proxy | [Python + curl](#python--curl) | Accepted records in JSON and CSV |
 | Use a proxy in a browser | [Playwright](#playwright) | Validated records in JSON |
 | Connect ProxyLane MCP & Playwright MCP | [MCP templates](#mcp--ai-coding-agents) | OAuth 2.1 setup and credential-free JSON templates |
+| Align TLS/JA4, stealth browsers & RAG crawlers | [Python & TypeScript templates](python/README.md) | `curl_cffi`, Camoufox, Patchright, Scrapling, Crawl4AI, Stagehand |
 | Check your SEO collector output | [SEO observations](#seo-observations) | Accepted observations and cost summary |
 | Compare providers on the same job | [Migration worksheet](#migration-worksheet) | A CSV for your own measurements |
 

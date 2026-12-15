@@ -1,6 +1,12 @@
 # MCP templates for AI coding agents
 
+[![ProxyLane MCP connector](https://glama.ai/mcp/connectors/dev.proxylane/proxylane/badges/score.svg)](https://glama.ai/mcp/connectors/dev.proxylane/proxylane)
+
 Credential-free Model Context Protocol (MCP) configuration templates for pairing [ProxyLane MCP](https://proxylane.dev/mcp-access) (`https://proxylane.dev/mcp`) with browser tools in Claude Code, Codex, and Cursor.
+
+- **Official MCP Registry manifest (`dev.proxylane/proxylane`):** [`server.json`](server.json)
+- **One-command CLI registration helper:** [`claude-code-setup.sh`](claude-code-setup.sh)
+- **Online schema & health inspector:** [ProxyLane on Glama MCP Connectors](https://glama.ai/mcp/connectors/dev.proxylane/proxylane) (browse tool definitions, quality score, and test online in [MCP Inspector](https://glama.ai/mcp/inspector))
 
 ## 1. Connect ProxyLane MCP (Streamable HTTP + OAuth 2.1)
 
