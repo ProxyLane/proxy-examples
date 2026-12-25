@@ -8,15 +8,10 @@
       "command": "npx",
       "args": [
         "-y",
-        "@playwright/mcp",
-        "--proxy-server=http://<PROXY_HOST>:<PROXY_PORT>"
-      ],
-      "env": {
-        "PROXY_SERVER": "http://<PROXY_HOST>:<PROXY_PORT>",
-        "PROXY_USERNAME": "${PROXY_USERNAME}",
-        "PROXY_PASSWORD": "${PROXY_PASSWORD}",
-        "NO_PROXY": "localhost,127.0.0.1,::1"
-      }
+        "@playwright/mcp@latest",
+        "--config",
+        "<CONFIG_PATH>"
+      ]
     }
   }
 }

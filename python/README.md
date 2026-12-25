@@ -8,9 +8,9 @@ Self-contained Python 3.10+ examples showing how to pair environment-driven HTTP
 | Script | Stack | Primary use case | Full guide |
 | --- | --- | --- | --- |
 | [`curl_cffi_ja4.py`](curl_cffi_ja4.py) | `curl_cffi` (`AsyncSession`) | Align Chrome JA4 TLS & HTTP/2 framing on lightweight HTTP/JSON requests | [JA4 TLS fingerprinting guide](https://proxylane.dev/blog/ja4-tls-fingerprinting-proxies) |
-| [`camoufox_geoip.py`](camoufox_geoip.py) | `camoufox[geoip]` | C++-patched Firefox with automatic exit-IP timezone and locale matching | [Camoufox proxy guide](https://proxylane.dev/blog/camoufox-proxy-python) |
-| [`patchright_stealth.py`](patchright_stealth.py) | `patchright` | CDP `Runtime.enable`-patched Chromium with WebRTC UDP leak protection | [Playwright stealth vs Patchright & Camoufox](https://proxylane.dev/blog/playwright-stealth-comparison) |
+| [`camoufox_geoip.py`](camoufox_geoip.py) | `camoufox[geoip]` | C++-patched Firefox with automatic exit-IP timezone and locale matching | [Camoufox proxy guide](https://proxylane.dev/blog/camoufox-proxy) |
+| [`patchright_stealth.py`](patchright_stealth.py) | `patchright` | CDP `Runtime.enable`-patched Chromium with WebRTC UDP leak protection | [Playwright stealth vs Patchright & Camoufox](https://proxylane.dev/blog/playwright-stealth-vs-camoufox-patchright) |
 | [`scrapling_stealthy.py`](scrapling_stealthy.py) | `scrapling[fetchers]` | Adaptive `StealthyFetcher` with sticky or rotating residential proxy | [Scrapling integration playbook](https://proxylane.dev/integrations/scrapling) |
-| [`crawl4ai_rag_markdown.py`](crawl4ai_rag_markdown.py) | `crawl4ai` | `AsyncWebCrawler` + `ProxyConfig` converting web pages to RAG Markdown | [Crawl4AI proxy rotation guide](https://proxylane.dev/blog/crawl4ai-proxy-rotation) |
+| [`crawl4ai_rag_markdown.py`](crawl4ai_rag_markdown.py) | `crawl4ai` | `AsyncWebCrawler` + `ProxyConfig` converting web pages to RAG Markdown | [Crawl4AI proxy rotation guide](https://proxylane.dev/blog/crawl4ai-proxy) |
 
 Generate custom endpoint strings for sticky cities, sessions, or dedicated Native ISP proxies in the [ProxyLane Config Generator](https://proxylane.dev/tools/proxy-config-generator).

@@ -19,16 +19,16 @@ class McpExamplesTest(unittest.TestCase):
 
         playwright = servers['playwright']
         self.assertEqual(playwright['command'], 'npx')
-        self.assertIn('--proxy-server=http://<PROXY_HOST>:<PROXY_PORT>', playwright['args'])
-        for arg in playwright['args']:
-            if arg.startswith('--proxy-server='):
-                self.assertNotIn('@', arg)
+        self.assertEqual(playwright['args'][-2:], ['--config', '<CONFIG_PATH>'])
+        self.assertNotIn('env', playwright)
 
-        env = playwright['env']
-        self.assertEqual(env['PROXY_SERVER'], 'http://<PROXY_HOST>:<PROXY_PORT>')
-        self.assertEqual(env['PROXY_USERNAME'], '${PROXY_USERNAME}')
-        self.assertEqual(env['PROXY_PASSWORD'], '${PROXY_PASSWORD}')
-        self.assertIn('127.0.0.1', env['NO_PROXY'])
+        config = json.loads((KIT / 'mcp' / 'playwright-mcp-config.json').read_text(encoding='utf-8'))
+        self.assertEqual(config['browser']['launchOptions']['proxy'], {
+            'server': 'http://<PROXY_HOST>:<PROXY_PORT>',
+            'username': '<PROXY_USERNAME>',
+            'password': '<PROXY_PASSWORD>',
+            'bypass': 'localhost,127.0.0.1',
+        })
         self.assertNotIn('.proxylane.local', raw)
 
     def test_mcp_readme_and_root_readme_document_oauth_and_links(self):
@@ -42,6 +42,7 @@ class McpExamplesTest(unittest.TestCase):
             'https://proxylane.dev/tools/proxy-config-generator',
             'https://proxylane.dev/blog/playwright-mcp-proxy',
             'playwright-mcp.json',
+            'playwright-mcp-config.json',
         ):
             self.assertIn(required, mcp_readme)
 
