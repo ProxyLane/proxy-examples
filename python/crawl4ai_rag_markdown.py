@@ -9,7 +9,7 @@ Environment variables:
   PROXY_PASSWORD  Proxy password (optional for IP-allowlisted gateways)
   TARGET_URL      Permitted page URL to convert to RAG-ready Markdown
 
-Guide: https://proxylane.dev/blog/crawl4ai-proxy-rotation
+Guide: https://proxylane.dev/blog/crawl4ai-proxy
 """
 
 from __future__ import annotations

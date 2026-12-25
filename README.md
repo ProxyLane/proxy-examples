@@ -100,7 +100,7 @@ This example reads one JSON document through a browser. It does not scrape arbit
 
 ## MCP & AI coding agents
 
-Connect `https://proxylane.dev/mcp` over Streamable HTTP + OAuth 2.1 in Claude Code or Codex, or start from [`mcp/playwright-mcp.json`](mcp/playwright-mcp.json) using `<PROXY_HOST>:<PROXY_PORT>` and private environment variables.
+Connect `https://proxylane.dev/mcp` over Streamable HTTP + OAuth 2.1 in Claude Code or Codex, or start from [`mcp/playwright-mcp.json`](mcp/playwright-mcp.json) and put the proxy login in [`mcp/playwright-mcp-config.json`](mcp/playwright-mcp-config.json).
 
 [Open MCP setup & templates](mcp/README.md) · [Turnkey MCP integrations](https://proxylane.dev/integrations) · [Proxy config generator](https://proxylane.dev/tools/proxy-config-generator) · [Playwright MCP proxy guide](https://proxylane.dev/blog/playwright-mcp-proxy)
 

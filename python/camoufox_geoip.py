@@ -9,7 +9,7 @@ Environment variables:
   PROXY_PASSWORD  Proxy password (optional for IP-allowlisted gateways)
   TARGET_URL      Optional target URL (defaults to https://api.ipify.org?format=json)
 
-Guide: https://proxylane.dev/blog/camoufox-proxy-python
+Guide: https://proxylane.dev/blog/camoufox-proxy
 """
 
 from __future__ import annotations

@@ -10,7 +10,7 @@
  *   PROXY_PASSWORD  Proxy password
  *   NO_PROXY        Keep set to "localhost,127.0.0.1,::1" so local CDP sockets bypass the proxy
  *
- * Guide: https://proxylane.dev/blog/stagehand-proxy-typescript
+ * Guide: https://proxylane.dev/blog/stagehand-proxy-setup
  */
 
 import { Stagehand } from "@browserbasehq/stagehand";

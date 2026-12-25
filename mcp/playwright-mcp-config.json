@@ -1,0 +1,13 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "proxy": {
+        "server": "http://<PROXY_HOST>:<PROXY_PORT>",
+        "username": "<PROXY_USERNAME>",
+        "password": "<PROXY_PASSWORD>",
+        "bypass": "localhost,127.0.0.1"
+      }
+    }
+  }
+}

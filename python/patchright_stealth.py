@@ -9,7 +9,7 @@ Environment variables:
   PROXY_PASSWORD  Proxy password
    browser_timezone Optional IANA timezone matching exit IP (e.g. America/New_York)
 
-Guide: https://proxylane.dev/blog/playwright-stealth-comparison
+Guide: https://proxylane.dev/blog/playwright-stealth-vs-camoufox-patchright
 """
 
 from __future__ import annotations
